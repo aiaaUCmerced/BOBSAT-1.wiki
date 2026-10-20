@@ -22,6 +22,8 @@ This folder contains the CAD models for the display model, the prospective test 
 These are *only the inputs and outputs* to the simulations that we do with the Hyperscape emulator. 
 ### F Prime
 This folder contains the F Prime files for messing around with flight software. 
+### Multiple Softwares
+This folder will have analyses that use multiple different softwares.
 
 ## data
 This folder contains static (reference) data that are used by multiple simulations. This can include outputs from analyses that we conduct. The purpose of this folder is to reduce file duplication across the repository. 
